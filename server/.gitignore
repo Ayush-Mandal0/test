@@ -1,0 +1,5 @@
+node_modules
+package-lock.json
+.env
+# Service account credentials
+app/Appointment_chatbot/pi-twin-chatbot-xiyt-ed65fedbf656.json
